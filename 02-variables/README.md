@@ -4,6 +4,7 @@ Lesson 2 of PadSlinger learns coding in Lua: Variables. Watch the video: https:/
 
 - `solution.lua` is the file to start from.
 - `padslinger.lua` is the code PadSlinger wrote in the video.
+- `solution_test.lua` has the tests. Run them with `just test`.
 
 A variable is a box with a name on it. You put something in the box, and the
 computer remembers it. Later you write the name of the box, and the computer

@@ -4,6 +4,7 @@ Lesson 1 of PadSlinger learns coding in Lua: Print. Watch the video: https://you
 
 - `solution.lua` is the file to start from.
 - `padslinger.lua` is the code PadSlinger wrote in the video.
+- `solution_test.lua` has the tests. Run them with `just test`.
 
 A program is a list of lines that tell the computer what to do. The computer
 does them one after the other, from the top to the bottom. The line `print`

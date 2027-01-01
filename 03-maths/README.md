@@ -4,6 +4,7 @@ Lesson 3 of PadSlinger learns coding in Lua: Maths. Watch the video: https://you
 
 - `solution.lua` is the file to start from.
 - `padslinger.lua` is the code PadSlinger wrote in the video.
+- `solution_test.lua` has the tests. Run them with `just test`.
 
 The computer is very good at maths. You write the sum, and the computer works
 out the answer. It can also open a box, change the number inside, and put the

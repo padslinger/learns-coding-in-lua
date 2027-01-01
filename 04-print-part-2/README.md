@@ -4,6 +4,7 @@ Lesson 4 of PadSlinger learns coding in Lua: Print (part 2). Watch the video: ht
 
 - `solution.lua` is the file to start from.
 - `padslinger.lua` is the code PadSlinger wrote in the video.
+- `solution_test.lua` has the tests. Run them with `just test`.
 
 PadSlinger found an old arcade machine, a big game box that runs on coins. Its start screen is almost empty, and you will fill it.
 
