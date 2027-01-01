@@ -2,7 +2,7 @@
 
 Lesson 1 of PadSlinger learns coding in Lua: Print. Watch the video: https://youtu.be/2o1L6ahaCHo
 
-- `solution.lua` is the file to start from.
+- `solution.lua` is the file to start from. Run it with `just run`.
 - `padslinger.lua` is the code PadSlinger wrote in the video.
 - `solution_test.lua` has the tests. Run them with `just test`.
 
@@ -76,7 +76,7 @@ Rules:
 Save the file: type `:w` and press Enter. Then, in the shell:
 
 ```
-lua solution.lua
+just run
 ```
 
 This runs your program. To run a program means: the computer does its lines.
@@ -85,3 +85,12 @@ Look at the screen and compare it with the four lines above.
 Did the computer answer with a line that has the word `error` in it? Then one
 line is not complete. Look for a missing quote or a missing bracket. The number
 in the message is the line where the computer got stuck.
+
+When the screen looks right, check your work:
+
+```
+just test
+```
+
+Every line that starts with `PASS` is a test your program passed. A line that
+starts with `FAIL` tells you what is still different.

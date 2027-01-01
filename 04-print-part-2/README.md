@@ -2,7 +2,7 @@
 
 Lesson 4 of PadSlinger learns coding in Lua: Print (part 2). Watch the video: https://youtu.be/p7L9M-_53lA
 
-- `solution.lua` is the file to start from.
+- `solution.lua` is the file to start from. Run it with `just run`.
 - `padslinger.lua` is the code PadSlinger wrote in the video.
 - `solution_test.lua` has the tests. Run them with `just test`.
 
@@ -41,4 +41,6 @@ PRESS START
 
 ## Try it
 
-Save with `:w`, then type `lua solution.lua` in the shell. Do it after every line you add. If you see `unfinished string`, a quote is missing at the end of a text: add the `"`.
+Save with `:w`, then type `just run` in the shell. Do it after every line you add. If you see `unfinished string`, a quote is missing at the end of a text: add the `"`.
+
+When the screen looks right, type `just test`. Every line that starts with `PASS` is a test your program passed. A line that starts with `FAIL` tells you what is still different.

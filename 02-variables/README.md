@@ -2,7 +2,7 @@
 
 Lesson 2 of PadSlinger learns coding in Lua: Variables. Watch the video: https://youtu.be/BMgi458r-iA
 
-- `solution.lua` is the file to start from.
+- `solution.lua` is the file to start from. Run it with `just run`.
 - `padslinger.lua` is the code PadSlinger wrote in the video.
 - `solution_test.lua` has the tests. Run them with `just test`.
 
@@ -90,7 +90,7 @@ Rules:
 Save the file: type `:w` and press Enter. Then, in the shell:
 
 ```
-lua solution.lua
+just run
 ```
 
 Look at the screen and compare it with the three lines above.
@@ -105,3 +105,12 @@ spelled the same way in every line.
 Now see why a variable is useful. Change `"Zara"` in the first line to your own
 name. Save and run again. Two lines on the screen changed, and you changed only
 one word. Then put `"Zara"` back and save, so the check can be green.
+
+When the screen looks right, check your work:
+
+```
+just test
+```
+
+Every line that starts with `PASS` is a test your program passed. A line that
+starts with `FAIL` tells you what is still different.
