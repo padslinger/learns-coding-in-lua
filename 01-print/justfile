@@ -1,0 +1,7 @@
+# run your program
+run:
+    lua solution.lua
+
+# run the tests on your program
+test:
+    lua runner.lua
