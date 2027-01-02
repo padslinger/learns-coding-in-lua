@@ -10,6 +10,7 @@ Every folder is one video. It has the task, the file to start from, the tests an
 | 2 | [Variables](02-variables/) | The Hero Card | https://youtu.be/BMgi458r-iA |
 | 3 | [Maths](03-maths/) | The Treasure Hunt | https://youtu.be/zn3pmV7TlbM |
 | 4 | [Print (part 2)](04-print-part-2/) | Press Start | https://youtu.be/p7L9M-_53lA |
+| 5 | [Variables (part 2)](05-variables-part-2/) | The High Score Card | https://youtu.be/sKkEkZdIRmY |
 
 ## Try a lesson yourself
 
